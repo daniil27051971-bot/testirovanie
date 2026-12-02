@@ -1,0 +1,6 @@
+Status: 200
+Headers:
+{'date': 'Wed, 02 Dec 2026 11:24:03 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, POST, DELETE, PUT', 'access-control-allow-headers': 'Content-Type, api_key, Authorization', 'server': 'Jetty(9.2.9.v20150224)'}
+
+Body:
+[{"id":988,"category":{"id":1216,"name":"string"},"name":"doggie","photoUrls":["string","string"],"tags":[{"id":7725,"name":"string"},{"id":5312,"name":"string"}],"status":"pending"},{"id":1076890,"category":{"id":1,"name":"Dogs"},"name":"UpdatedWorkflowDog-1076890","photoUrls":["https://example.com/photo1.jpg"],"tags":[{"id":1,"name":"test-tag"}],"status":"pending"}]

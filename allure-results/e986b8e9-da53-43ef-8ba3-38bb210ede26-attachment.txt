@@ -1,0 +1,33 @@
+'POST example'
+'https://petstore.swagger.io/v2/store/order'
+200
+'OK'
+'{"id":6,"petId":427,"quantity":2,"shipDate":"2026-12-02T11:24:08.000+0000","status":"placed","complete":true}'
+{'complete': True,
+ 'id': 6,
+ 'petId': 427,
+ 'quantity': 2,
+ 'shipDate': '2026-12-02T11:24:08.000+0000',
+ 'status': 'placed'}
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/store/order/6'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"6"}'
+{'code': 200, 'message': '6', 'type': 'unknown'}
+'**********'
+'GET example'
+'https://petstore.swagger.io/v2/store/order/6'
+404
+'Not Found'
+'{"code":1,"type":"error","message":"Order not found"}'
+{'code': 1, 'message': 'Order not found', 'type': 'error'}
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/store/order/6'
+404
+'Not Found'
+'{"code":404,"type":"unknown","message":"Order Not Found"}'
+{'code': 404, 'message': 'Order Not Found', 'type': 'unknown'}
+'**********'

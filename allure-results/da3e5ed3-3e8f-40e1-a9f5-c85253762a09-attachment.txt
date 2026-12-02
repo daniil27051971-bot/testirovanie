@@ -1,0 +1,28 @@
+'POST example'
+'https://petstore.swagger.io/v2/user'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"80164746"}'
+{'code': 200, 'message': '80164746', 'type': 'unknown'}
+'**********'
+'GET example'
+'https://petstore.swagger.io/v2/user/qa_user_f15ff751'
+200
+'OK'
+'{"id":80164746,"username":"qa_user_f15ff751","firstName":"Ivan","lastName":"Petrov","email":"ivan.petrov@example.com","password":"Passw0rd!","phone":"+79990000000","userStatus":1}'
+{'email': 'ivan.petrov@example.com',
+ 'firstName': 'Ivan',
+ 'id': 80164746,
+ 'lastName': 'Petrov',
+ 'password': 'Passw0rd!',
+ 'phone': '+79990000000',
+ 'userStatus': 1,
+ 'username': 'qa_user_f15ff751'}
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/user/qa_user_f15ff751'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"qa_user_f15ff751"}'
+{'code': 200, 'message': 'qa_user_f15ff751', 'type': 'unknown'}
+'**********'

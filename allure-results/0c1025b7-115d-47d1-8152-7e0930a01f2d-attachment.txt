@@ -1,0 +1,6 @@
+Status: 200
+Headers:
+{'date': 'Wed, 02 Dec 2026 11:24:00 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, POST, DELETE, PUT', 'access-control-allow-headers': 'Content-Type, api_key, Authorization', 'server': 'Jetty(9.2.9.v20150224)'}
+
+Body:
+{"id":7076502,"category":{"id":4140560,"name":"wNDpAqGy"},"name":"NGhysMwB","photoUrls":["https://example.com/ndFvmO570CDT.jpg"],"tags":[],"status":"available"}
