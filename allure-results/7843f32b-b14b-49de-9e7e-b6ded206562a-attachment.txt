@@ -1,7 +1,0 @@
-POST https://petstore.swagger.io/v2/pet
-
-Headers:
-{'host': 'petstore.swagger.io', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'user-agent': 'python-httpx/0.29.0', 'content-length': '154', 'content-type': 'application/json'}
-
-Body:
-{"id":4001674,"category":{"id":8319958,"name":"rEBBD2"},"name":"SLZ45zmSS","photoUrls":["https://example.com/Y6IBmeI.jpg"],"tags":[],"status":"available"}

@@ -1,6 +1,0 @@
-Status: 200
-Headers:
-{'date': 'Wed, 02 Dec 2026 11:24:01 GMT', 'content-type': 'application/json', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, POST, DELETE, PUT', 'access-control-allow-headers': 'Content-Type, api_key, Authorization', 'server': 'Jetty(9.2.9.v20150224)'}
-
-Body:
-{"id":1496072,"category":{"id":8056091,"name":"jbHc2kTXvQ"},"name":"UpdatedPet","photoUrls":["https://example.com/W4BwNWNwOUy.jpg"],"tags":[],"status":"sold"}

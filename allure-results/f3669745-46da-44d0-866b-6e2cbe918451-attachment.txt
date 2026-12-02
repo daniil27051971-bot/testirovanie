@@ -1,0 +1,31 @@
+'POST example'
+'https://petstore.swagger.io/v2/store/order'
+200
+'OK'
+'{"id":9,"petId":208,"quantity":2,"shipDate":"2026-12-02T13:30:52.000+0000","status":"placed","complete":true}'
+{'complete': True,
+ 'id': 9,
+ 'petId': 208,
+ 'quantity': 2,
+ 'shipDate': '2026-12-02T13:30:52.000+0000',
+ 'status': 'placed'}
+'**********'
+'GET example'
+'https://petstore.swagger.io/v2/store/order/9'
+200
+'OK'
+'{"id":9,"petId":208,"quantity":2,"shipDate":"2026-12-02T13:30:52.000+0000","status":"placed","complete":true}'
+{'complete': True,
+ 'id': 9,
+ 'petId': 208,
+ 'quantity': 2,
+ 'shipDate': '2026-12-02T13:30:52.000+0000',
+ 'status': 'placed'}
+'**********'
+'DELETE example'
+'https://petstore.swagger.io/v2/store/order/9'
+200
+'OK'
+'{"code":200,"type":"unknown","message":"9"}'
+{'code': 200, 'message': '9', 'type': 'unknown'}
+'**********'
